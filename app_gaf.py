@@ -104,8 +104,8 @@ def to_excel_bytes(df_export: pd.DataFrame) -> bytes:
 # SIDEBAR (MÊME LOGIQUE QUE GRIFF)
 # -------------------------------------------------------------------
 with st.sidebar:
-    if os.path.exists("LOGO-HD-Court-Image+Nom.jpg"):
-        st.image("LOGO-HD-Court-Image+Nom.jpg", use_container_width=True)
+    if os.path.exists("LOGO-HD-Court-Image+Nom.png"):
+        st.image("LOGO-HD-Court-Image+Nom.png", use_container_width=True)
 
     st.markdown("### 📂 Chargement des simulations")
     st.caption("Téléversez vos exports Artis du mois pour générer l'analyse. Aucune donnée n'est conservée en ligne.")
